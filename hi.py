@@ -1,3 +1,3 @@
-print("world")
+print("left")
 
 print("no")
